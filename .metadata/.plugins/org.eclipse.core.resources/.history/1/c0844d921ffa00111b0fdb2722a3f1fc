@@ -1,0 +1,9 @@
+package com.hospital.dao;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.hospital.model.BedAssignmentHistory;
+
+public interface BedAssignmentHistoryRepository extends JpaRepository<BedAssignmentHistory, Long> {
+
+}

@@ -1,0 +1,20 @@
+package com.hospital.service;
+
+import org.jspecify.annotations.Nullable;
+
+import com.hospital.dto.BedDTO;
+import com.hospital.dto.RoomDTO;
+
+public interface RoomService {
+
+	RoomDTO addRoom(RoomDTO roomDTO);
+
+	BedDTO addBedToRoom(String roomNumber, BedDTO bedDTO);
+
+	RoomDTO updateRoom(String roomNumber, RoomDTO roomDTO);
+
+	void deleteRoom(String roomNumber);
+
+	BedDTO updateBed(String bedNumber, BedDTO bedDTO);
+
+}

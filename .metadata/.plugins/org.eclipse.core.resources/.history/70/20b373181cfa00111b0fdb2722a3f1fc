@@ -1,0 +1,77 @@
+package com.hospital.service.impl;
+
+import java.util.List;
+
+import com.hospital.dto.BedDTO;
+import com.hospital.dto.RoomDTO;
+import com.hospital.service.RoomService;
+
+public class RoomServiceImpl implements RoomService {
+
+	@Override
+	public RoomDTO addRoom(RoomDTO roomDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public BedDTO addBedToRoom(String roomNumber, BedDTO bedDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public RoomDTO updateRoom(String roomNumber, RoomDTO roomDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteRoom(String roomNumber) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public BedDTO updateBed(String bedNumber, BedDTO bedDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteBed(String bedNumber) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public void assignBedToPatient(String bedNumber, String patientId) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public void vacateBed(String bedNumber) {
+		// TODO Auto-generated method stub
+
+	}
+
+	@Override
+	public List<BedDTO> getAvailableBedsInRoom(String roomNumber) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<BedDTO> getAllAvailableBeds() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public BedDTO getBedDetailsByPatientId(String patientId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

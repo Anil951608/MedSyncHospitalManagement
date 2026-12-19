@@ -1,0 +1,100 @@
+package com.hospital.service.impl;
+
+import com.hospital.dao.PatientRepository;
+
+import java.util.List;
+
+import org.springframework.dao.DataAccessException;
+import org.springframework.stereotype.Service;
+
+import com.hospital.builder.PatientBuilder;
+import com.hospital.dto.PatientDetailsDTO;
+import com.hospital.dto.RegistePatientDTO;
+import com.hospital.exception.PatientNotFoundException;
+import com.hospital.exception.PatientServiceException;
+import com.hospital.model.Patient;
+import com.hospital.service.PatientService;
+import com.hospital.util.Constants;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@Slf4j
+public class PatientServiceImpl implements PatientService {
+
+	private final PatientRepository patientRepository;
+
+	PatientServiceImpl(PatientRepository patientRepository) {
+		this.patientRepository = patientRepository;
+	}
+
+	@Override
+	public PatientDetailsDTO registerPatient(RegistePatientDTO patientDTO) {
+		try {
+			Patient patient = PatientBuilder.buildPatientFromDTO(patientDTO);
+			Patient savedPatient = patientRepository.save(patient);
+			log.info(Constants.CREATED,"Patient ",savedPatient.getPatientId());
+			return PatientBuilder.buildPatientDetailsDTOFromPatient(savedPatient);
+		} catch (Exception e) {
+			log.error(Constants.ERROR," saving patient: ",e.getMessage());
+			throw new PatientServiceException(Constants.ERROR+" saving patient: "+e.getMessage());
+		}
+	}
+
+	@Override
+	public PatientDetailsDTO updatePatient(String id, RegistePatientDTO patientDTO) {
+		try {
+			
+			Patient existingPatient = patientRepository.findById(id)
+					.orElseThrow(()-> new PatientNotFoundException("Patient "+Constants.NOT_FOUND+id));
+			log.info(Constants.RETRIEVED,"Patient",id);
+			
+			Patient updatedPatient = PatientBuilder.buildPatientFromDTO(patientDTO);
+			updatedPatient.setPatientId(existingPatient.getPatientId());
+			updatedPatient.getAddress().setAddressId(existingPatient.getAddress().getAddressId());
+			
+			patientRepository.save(updatedPatient);
+			log.info("Patient {} ",Constants.UPDATED,id);
+			
+			return PatientBuilder.buildPatientDetailsDTOFromPatient(updatedPatient);
+			
+		} catch (DataAccessException e) {
+			// TODO: handle exception
+		}catch (PatientNotFoundException e) {
+		// TODO: handle exception
+	}catch (Exception e) {
+	// TODO: handle exception
+}
+	}
+
+	@Override
+	public PatientDetailsDTO getPatientById(String id) {
+		
+		return null;
+	}
+
+	@Override
+	public List<PatientDetailsDTO> getAllPatients() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<PatientDetailsDTO> getPatientByName(String name) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public PatientDetailsDTO getPatientByPhoneNumber(String phoneNumber) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deletePatient(String patientId) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

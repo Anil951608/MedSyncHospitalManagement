@@ -1,0 +1,72 @@
+package com.hospital.service.impl;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.hospital.builder.StaffBuilder;
+import com.hospital.dao.StaffRepository;
+import com.hospital.dto.RegisterStaffDTO;
+import com.hospital.dto.StaffDetailsDTO;
+import com.hospital.model.Staff;
+import com.hospital.service.StaffService;
+import com.hospital.util.Constants;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@Slf4j
+public class StaffServiceImpl implements StaffService {
+
+	private final StaffRepository staffRepository;
+
+	StaffServiceImpl(StaffRepository staffRepository) {
+		this.staffRepository = staffRepository;
+	}
+
+	@Override
+	public StaffDetailsDTO registerStaff(RegisterStaffDTO registerStaffDTO) {
+		try {
+			Staff staff = StaffBuilder.buildStaffFromDTO(registerStaffDTO);
+			Staff savedStaff = staffRepository.save(staff);
+			log.info("Staff " + Constants.CREATED, savedStaff.getStaffId());
+			
+			return StaffBuilder.buildStaffDetailsDTOFromStaff(savedStaff);
+			
+		} catch (Exception e) {
+			log.error("{} saving staff: {}", Constants.ERROR, e.getMessage());
+            throw new StaffServiceException(Constants.ERROR + " saving staff: " + e.getMessage());
+		}
+	}
+
+	@Override
+	public StaffDetailsDTO updateStaff(String staffId, RegisterStaffDTO registerStaffDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public StaffDetailsDTO getStaffDetails(String id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<StaffDetailsDTO> getAllStaffDetails() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<StaffDetailsDTO> getStaffByName(String name) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteStaff(String id) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,55 @@
+package com.hospital.service.impl;
+
+import java.time.LocalDate;
+import java.util.List;
+
+import com.hospital.dto.AppointmentDTO;
+import com.hospital.dto.RescheduleAppointmentDTO;
+import com.hospital.service.AppointmentService;
+
+public class AppointmentServiceImpl implements AppointmentService {
+
+	@Override
+	public AppointmentDTO bookAppointment(AppointmentDTO appointmentDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public AppointmentDTO rescheduleAppointment(String appointmentId,
+			RescheduleAppointmentDTO rescheduleAppointmentDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public AppointmentDTO getAppointmentDetails(String appointmentId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<AppointmentDTO> getAllAppointments() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<AppointmentDTO> getFutureAppointmentsByDoctor(String doctorId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<AppointmentDTO> getAppointmentsOfDoctorByDate(String doctorId, LocalDate appointmentDate) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void cancelAppointment(String appointmentId) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,367 @@
+2026-12-18T08:57:03.648+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T08:57:03.660+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T08:57:03.752+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-18T08:57:03.753+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-18T08:57:04.948+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T08:57:05.089+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 127 ms. Found 10 JPA repository interfaces.
+2026-12-18T08:57:05.912+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T08:57:05.932+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T08:57:05.932+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T08:57:06.000+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2246 ms
+2026-12-18T08:57:06.180+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T08:57:06.266+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-18T08:57:06.884+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T08:57:06.927+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-18T08:57:07.144+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T08:57:07.147+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-18T08:57:07.181+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T08:57:07.211+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T08:57:08.916+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T08:57:09.002+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:57:09.090+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-18T08:57:10.787+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T08:57:10.959+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T08:57:11.115+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T08:57:11.115+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T08:57:11.969+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T08:57:12.068+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T08:57:12.077+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 9.122 seconds (process running for 9.85)
+2026-12-18T08:57:12.081+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T08:57:12.081+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T08:57:22.694+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-18T08:57:22.703+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T08:57:22.718+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T08:57:22.733+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:57:22.762+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [Thread-1] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T08:57:22.764+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-18T08:57:22.768+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-18T08:57:22.943+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T08:57:22.944+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T08:57:23.511+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T08:57:23.564+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 10 JPA repository interfaces.
+2026-12-18T08:57:23.739+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T08:57:23.740+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T08:57:23.740+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T08:57:23.783+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 834 ms
+2026-12-18T08:57:23.832+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T08:57:23.871+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T08:57:23.872+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-18T08:57:23.874+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T08:57:23.874+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-18T08:57:23.876+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T08:57:23.877+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T08:57:24.170+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T08:57:24.204+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:57:24.691+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T08:57:24.754+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T08:57:24.840+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T08:57:24.841+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T08:57:25.255+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T08:57:25.287+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T08:57:25.292+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 2.421 seconds (process running for 23.065)
+2026-12-18T08:57:25.294+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T08:57:25.294+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T08:57:25.295+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-18T08:57:26.672+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2026-12-18T08:57:26.674+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T08:57:26.680+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T08:57:26.684+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:57:26.693+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [Thread-5] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T08:57:26.694+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-12-18T08:57:26.695+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-12-18T08:57:26.796+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T08:57:26.796+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T08:57:27.123+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T08:57:27.174+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 10 JPA repository interfaces.
+2026-12-18T08:57:27.353+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T08:57:27.354+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T08:57:27.354+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T08:57:27.393+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 595 ms
+2026-12-18T08:57:27.456+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T08:57:27.497+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T08:57:27.498+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-18T08:57:27.501+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T08:57:27.501+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-18T08:57:27.502+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T08:57:27.503+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T08:57:27.768+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T08:57:27.799+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T08:57:28.339+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T08:57:28.400+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T08:57:28.468+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T08:57:28.468+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T08:57:28.844+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T08:57:28.882+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T08:57:28.886+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 2.121 seconds (process running for 26.66)
+2026-12-18T08:57:28.888+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T08:57:28.888+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T08:57:28.889+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-18T08:58:08.207+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T08:58:08.208+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T08:58:08.211+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-18T08:58:18.769+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 1021 ms
+2026-12-18T08:59:31.290+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.h.service.impl.DoctorServiceImpl       : Doctor Registered MED-211E9129 with Id : {}
+2026-12-18T09:01:14.429+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.service.impl.DoctorServiceImpl       : Doctor Registered MED-E5CCAA76 with Id : {}
+2026-12-18T09:04:10.147+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.h.s.impl.DoctorScheduleServiceImpl     : Marking doctor with ID MED-E5CCAA76 as unavailable for dates: [2026-12-19, 2026-12-20, 2026-12-25, 2026-12-28]
+2026-12-18T09:04:10.220+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.h.s.impl.DoctorScheduleServiceImpl     : Successfully marked doctor MED-E5CCAA76 as unavailable for new dates: [2026-12-19, 2026-12-20, 2026-12-25, 2026-12-28]
+2026-12-18T09:07:05.143+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.h.s.impl.DoctorScheduleServiceImpl     : Checking availability for doctor ID MED-E5CCAA76 on 2026-12-19
+2026-12-18T09:07:05.330+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.h.s.impl.DoctorScheduleServiceImpl     : Doctor MED-E5CCAA76 is UNAVAILABLE on 2026-12-19
+2026-12-18T09:17:08.290+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [HikariPool-3:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=8m40s494ms540µs).
+2026-12-18T09:17:46.795+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.h.s.impl.DoctorScheduleServiceImpl     : Checking availability for doctor ID MED-E5CCAA76 on 2026-12-18
+2026-12-18T09:17:46.814+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.h.s.impl.DoctorScheduleServiceImpl     : Doctor MED-E5CCAA76 is AVAILABLE on 2026-12-18
+2026-12-18T09:17:54.736+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.s.impl.DoctorScheduleServiceImpl     : Checking availability for doctor ID MED-E5CCAA76 on 2026-12-25
+2026-12-18T09:17:54.740+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.s.impl.DoctorScheduleServiceImpl     : Doctor MED-E5CCAA76 is UNAVAILABLE on 2026-12-25
+2026-12-18T09:18:59.953+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.h.s.impl.DoctorScheduleServiceImpl     : Removing unavailable dates for doctor with ID MED-E5CCAA76: [2026-12-25, 2026-12-20]
+2026-12-18T09:19:00.119+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.h.s.impl.DoctorScheduleServiceImpl     : Successfully removed unavailable dates for doctor MED-E5CCAA76
+2026-12-18T09:19:25.405+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-4] c.h.s.impl.DoctorScheduleServiceImpl     : Checking availability for doctor ID MED-E5CCAA76 on 2026-12-25
+2026-12-18T09:19:25.412+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-4] c.h.s.impl.DoctorScheduleServiceImpl     : Doctor MED-E5CCAA76 is AVAILABLE on 2026-12-25
+2026-12-18T09:21:20.672+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.time.LocalTime` from String "string": Failed to deserialize `java.time.LocalTime` (with format 'Value(HourOfDay,2)':'Value(MinuteOfHour,2)[':'Value(SecondOfMinute,2)[Fraction(NanoOfSecond,0,9,DecimalPoint)]]'): (java.time.format.DateTimeParseException) Text 'string' could not be parsed at index 0]
+2026-12-18T09:23:57.443+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.PatientServiceImpl      : Registered Patient  with Id : 202612631520
+2026-12-18T09:27:17.670+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-E5CCAA76, patientId=202612631520, appointmentDate=2026-12-19, startTime=10:00, endTime=11:00, notes=neuroSergen)
+2026-12-18T09:27:17.742+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.hospital.exception.DoctorUnavailableException: Doctor is not available on : 2026-12-19]
+2026-12-18T09:29:00.111+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-211E9129, patientId=202612631520, appointmentDate=2026-12-19, startTime=10:00, endTime=11:00, notes=neuroSergen)
+2026-12-18T09:32:00.048+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-18T09:32:00.087+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-10] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T09:32:00.128+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T09:32:00.155+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-10] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T09:32:00.188+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [Thread-10] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T09:32:00.189+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-12-18T09:32:00.192+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-10] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+2026-12-18T09:32:00.685+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T09:32:00.686+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T09:32:01.222+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T09:32:01.267+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 42 ms. Found 10 JPA repository interfaces.
+2026-12-18T09:32:01.541+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T09:32:01.543+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T09:32:01.543+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T09:32:01.579+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 887 ms
+2026-12-18T09:32:01.691+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T09:32:01.778+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T09:32:01.780+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-18T09:32:01.784+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn41: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T09:32:01.784+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-18T09:32:01.786+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T09:32:01.786+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T09:32:02.108+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T09:32:02.133+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T09:32:02.672+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T09:32:02.738+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T09:32:02.823+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T09:32:02.824+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T09:32:03.219+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T09:32:03.262+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T09:32:03.267+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 2.715 seconds (process running for 2101.04)
+2026-12-18T09:32:03.268+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T09:32:03.268+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T09:32:03.270+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-18T09:32:09.460+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T09:32:09.460+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T09:32:09.465+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-18T09:32:18.405+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 513 ms
+2026-12-18T09:34:06.665+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.h.service.impl.DoctorServiceImpl       : Doctor Registered MED-DA31DE3F with Id : {}
+2026-12-18T09:34:32.047+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] c.h.service.impl.PatientServiceImpl      : Registered Patient  with Id : 202612452359
+2026-12-18T09:34:59.641+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-DA31DE3F, patientId=202612452359, appointmentDate=2026-12-18, startTime=10:00, endTime=11:00, notes=string)
+2026-12-18T09:37:06.504+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-DA31DE3F, patientId=202612452359, appointmentDate=2026-12-18, startTime=10:00, endTime=11:00, notes=string)
+2026-12-18T09:37:10.833+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] com.hospital.notification.EmailService   : Appointment confirmation email sent successfully to anil@gmail.com
+2026-12-18T09:37:10.833+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.AppointmentServiceImpl  : Successfully booked appointment for patient 202612452359 with doctor MED-DA31DE3F on 2026-12-18 from 10:00 to 11:00
+2026-12-18T09:41:48.672+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `java.time.LocalTime` from String "1:00": Failed to deserialize `java.time.LocalTime` (with format 'Value(HourOfDay,2)':'Value(MinuteOfHour,2)[':'Value(SecondOfMinute,2)[Fraction(NanoOfSecond,0,9,DecimalPoint)]]'): (java.time.format.DateTimeParseException) Text '1:00' could not be parsed at index 0]
+2026-12-18T09:42:23.319+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.h.service.impl.AppointmentServiceImpl  : Rescheduling appointment ID: 261218091252DE3F to 2026-12-18 from 12:00 to 13:00
+2026-12-18T09:42:23.434+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.hospital.exception.AppointmentAlreadyExistsException: Doctor already has an appointment during this time.]
+2026-12-18T09:49:13.902+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-12-18T09:49:13.950+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-14] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T09:49:13.971+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T09:49:14.023+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-14] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T09:49:14.086+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [Thread-14] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T09:49:14.087+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-14] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-12-18T09:49:14.094+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-14] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-12-18T09:49:14.977+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T09:49:14.978+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T09:49:15.493+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T09:49:15.544+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 10 JPA repository interfaces.
+2026-12-18T09:49:15.786+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T09:49:15.790+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T09:49:15.791+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T09:49:15.842+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 857 ms
+2026-12-18T09:49:15.960+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T09:49:16.043+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T09:49:16.046+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-12-18T09:49:16.053+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection conn52: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T09:49:16.053+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-12-18T09:49:16.054+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T09:49:16.055+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T09:49:16.473+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T09:49:16.500+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T09:49:16.979+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T09:49:17.032+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T09:49:17.099+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T09:49:17.099+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T09:49:17.459+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T09:49:17.498+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T09:49:17.505+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 2.717 seconds (process running for 3135.278)
+2026-12-18T09:49:17.507+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T09:49:17.507+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T09:49:17.508+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-18T09:49:28.117+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T09:49:28.117+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T09:49:28.120+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-18T09:49:37.644+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 541 ms
+2026-12-18T09:51:41.606+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.h.service.impl.DoctorServiceImpl       : Doctor Registered MED-9BA8D36F with Id : {}
+2026-12-18T09:52:06.702+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.h.service.impl.PatientServiceImpl      : Registered Patient  with Id : 202612177494
+2026-12-18T09:52:30.376+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-9BA8D36F, patientId=202612177494, appointmentDate=2026-12-18, startTime=10:00, endTime=11:00, notes=string)
+2026-12-18T09:53:13.278+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.AppointmentServiceImpl  : Booking appointment: AppointmentDTO(appointmentId=null, doctorId=MED-9BA8D36F, patientId=202612177494, appointmentDate=2026-12-18, startTime=10:00, endTime=11:00, notes=string)
+2026-12-18T09:53:16.952+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] com.hospital.notification.EmailService   : Appointment confirmation email sent successfully to anil@gmail.com
+2026-12-18T09:53:16.952+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.AppointmentServiceImpl  : Successfully booked appointment for patient 202612177494 with doctor MED-9BA8D36F on 2026-12-18 from 10:00 to 11:00
+2026-12-18T09:53:52.384+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] c.h.service.impl.AppointmentServiceImpl  : Rescheduling appointment ID: 261218091230D36F to 2026-12-18 from 12:00 to 13:00
+2026-12-18T09:53:52.429+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] c.h.service.impl.AppointmentServiceImpl  : Successfully rescheduled appointment ID: 261218091230D36F to 2026-12-18 from 12:00 to 13:00
+2026-12-18T09:56:08.439+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.h.service.impl.AppointmentServiceImpl  : Fetching details for appointment ID: 261218091230D36F
+2026-12-18T09:56:17.143+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.h.service.impl.AppointmentServiceImpl  : Fetching details for appointment ID: 1
+2026-12-18T09:56:17.151+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [com.hospital.exception.AppointmentNotFoundException: Appointment not found with ID: 1]
+2026-12-18T09:56:40.341+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] c.h.service.impl.AppointmentServiceImpl  : Fetching all appointments
+2026-12-18T09:57:10.467+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] c.h.service.impl.AppointmentServiceImpl  : Fetching appointments for doctor ID: MED-9BA8D36F
+2026-12-18T09:57:54.835+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.service.impl.AppointmentServiceImpl  : Fetching appointments for doctor MED-9BA8D36F on 2026-12-19
+2026-12-18T09:57:54.846+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.h.service.impl.AppointmentServiceImpl  : No appointments found for doctor MED-9BA8D36F on 2026-12-19
+2026-12-18T09:58:00.370+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.h.service.impl.AppointmentServiceImpl  : Fetching appointments for doctor MED-9BA8D36F on 2026-12-18
+2026-12-18T09:58:44.515+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-4] c.h.service.impl.AppointmentServiceImpl  : Cancelling appointment with ID: 261218091230D36F
+2026-12-18T09:58:44.525+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-4] c.h.service.impl.AppointmentServiceImpl  : Appointment cancelled successfully with ID: 261218091230D36F
+2026-12-18T10:03:57.105+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.hospital.service.impl.RoomServiceImpl  : Adding new room: RoomDTO(roomNumber=F101, roomType=GENERAL, capacity=20, bedsList=[BedDTO(bedNumber=1, isOccupied=null, roomNumber=F101)])
+2026-12-18T10:03:57.351+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23502, SQLState: 23502
+2026-12-18T10:03:57.351+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] org.hibernate.orm.jdbc.error             : NULL not allowed for column "PATIENT_ID"; SQL statement:
+insert into bed (is_occupied,patient_id,room_number,bed_number) values (?,?,?,?) [23502-252]
+2026-12-18T10:04:28.243+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.hospital.service.impl.RoomServiceImpl  : Adding new room: RoomDTO(roomNumber=F101, roomType=GENERAL, capacity=20, bedsList=[BedDTO(bedNumber=1, isOccupied=null, roomNumber=F101)])
+2026-12-18T10:04:28.251+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 23502, SQLState: 23502
+2026-12-18T10:04:28.251+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] org.hibernate.orm.jdbc.error             : NULL not allowed for column "PATIENT_ID"; SQL statement:
+insert into bed (is_occupied,patient_id,room_number,bed_number) values (?,?,?,?) [23502-252]
+2026-12-18T10:07:05.002+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 0 deletions, 2 modifications)
+2026-12-18T10:07:05.005+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-18] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T10:07:05.013+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T10:07:05.023+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-18] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T10:07:05.033+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [Thread-18] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T10:07:05.034+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-18] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-12-18T10:07:05.035+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [Thread-18] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-12-18T10:07:05.230+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Starting MedSyncAiHosptialManagementApplication using Java 21.0.11 with PID 5044 (E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement\target\classes started by amaan in E:\STSNotes\MedSyncAIHospitalManagement\MedSyncAIHosptialManagement)
+2026-12-18T10:07:05.230+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : The following 1 profile is active: "dev"
+2026-12-18T10:07:05.804+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-18T10:07:05.850+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 10 JPA repository interfaces.
+2026-12-18T10:07:06.042+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-18T10:07:06.044+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-18T10:07:06.044+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-18T10:07:06.079+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 844 ms
+2026-12-18T10:07:06.141+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-18T10:07:06.205+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-18T10:07:06.207+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-12-18T10:07:06.210+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection conn63: url=jdbc:h2:mem:testdb user=ROOT
+2026-12-18T10:07:06.211+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-12-18T10:07:06.213+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-18T10:07:06.213+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-18T10:07:06.596+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-18T10:07:06.617+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T10:07:07.219+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] c.h.service.impl.StaffServiceImpl        : Admin staff created successfully!
+2026-12-18T10:07:07.279+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-18T10:07:07.362+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name authenticaionProvider
+2026-12-18T10:07:07.363+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+2026-12-18T10:07:07.731+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-12-18T10:07:07.810+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-18T10:07:07.814+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] h.MedSyncAiHosptialManagementApplication : Started MedSyncAiHosptialManagementApplication in 2.641 seconds (process running for 4205.587)
+2026-12-18T10:07:07.815+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-18T10:07:07.815+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-18T10:07:07.816+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-12-18T10:07:26.796+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-18T10:07:26.796+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-18T10:07:26.800+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-12-18T10:07:27.778+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 466 ms
+2026-12-18T10:08:27.054+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.hospital.service.impl.RoomServiceImpl  : Adding new room: RoomDTO(roomNumber=F101, roomType=GENERAL, capacity=20, bedsList=[BedDTO(bedNumber=1, isOccupied=null, roomNumber=F101)])
+2026-12-18T10:08:27.113+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.hospital.service.impl.RoomServiceImpl  : Room added successfully: F101
+2026-12-18T10:11:24.245+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.hospital.service.impl.RoomServiceImpl  : Adding new bed to room F101: BedDTO(bedNumber=2, isOccupied=true, roomNumber=F101)
+2026-12-18T10:11:24.275+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.hospital.service.impl.RoomServiceImpl  : Bed 2 added to room F101
+2026-12-18T10:12:00.257+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.hospital.service.impl.RoomServiceImpl  : Adding new bed to room F101: BedDTO(bedNumber=3, isOccupied=true, roomNumber=string)
+2026-12-18T10:12:00.289+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-9] c.hospital.service.impl.RoomServiceImpl  : Bed 3 added to room F101
+2026-12-18T10:16:59.804+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.hospital.service.impl.RoomServiceImpl  : Updating room details for room F101
+2026-12-18T10:16:59.813+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.hospital.service.impl.RoomServiceImpl  : Room F101 updated successfully
+2026-12-18T10:19:00.629+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.hospital.service.impl.RoomServiceImpl  : Adding new room: RoomDTO(roomNumber=F102, roomType=GENERAL, capacity=20, bedsList=[BedDTO(bedNumber=1, isOccupied=null, roomNumber=F102)])
+2026-12-18T10:19:00.647+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-8] c.hospital.service.impl.RoomServiceImpl  : Room added successfully: F102
+2026-12-18T10:19:46.761+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.hospital.service.impl.RoomServiceImpl  : Deleting room F102
+2026-12-18T10:19:46.813+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.hospital.service.impl.RoomServiceImpl  : Room F102 deleted successfully
+2026-12-18T10:24:25.273+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] c.hospital.service.impl.RoomServiceImpl  : Updating bed details for bed 2
+2026-12-18T10:24:25.282+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-7] c.hospital.service.impl.RoomServiceImpl  : Bed 2 updated successfully
+2026-12-18T10:25:04.141+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.hospital.service.impl.RoomServiceImpl  : Deleting bed 3
+2026-12-18T10:25:04.149+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-6] c.hospital.service.impl.RoomServiceImpl  : Bed 3 deleted successfully
+2026-12-18T10:26:03.717+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.h.service.impl.PatientServiceImpl      : Registered Patient  with Id : 202612525855
+2026-12-18T10:26:15.318+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-1] c.hospital.service.impl.RoomServiceImpl  : Assigning bed 2 to patient 202612525855
+2026-12-18T10:31:01.372+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-10] c.hospital.service.impl.RoomServiceImpl  : Vacating bed 2
+2026-12-18T10:33:19.276+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-2] c.hospital.service.impl.RoomServiceImpl  : Fetching available beds for room F101
+2026-12-18T10:34:08.360+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-3] c.hospital.service.impl.RoomServiceImpl  : Fetching available beds for room F101
+2026-12-18T10:34:25.037+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-5] c.hospital.service.impl.RoomServiceImpl  : Fetching available beds
+2026-12-18T10:35:22.397+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [http-nio-8080-exec-4] c.hospital.service.impl.RoomServiceImpl  : Fetching bed details for patient 202612525855
+2026-12-18T10:35:43.488+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2026-12-18T10:35:43.506+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-18T10:35:43.517+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-18T10:35:43.535+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-18T10:35:43.558+05:30  WARN 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-252]
+2026-12-18T10:35:43.558+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-12-18T10:35:43.560+05:30  INFO 5044 --- [MedSyncAIHosptialManagement] [RMI TCP Connection(116)-192.168.1.9] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.

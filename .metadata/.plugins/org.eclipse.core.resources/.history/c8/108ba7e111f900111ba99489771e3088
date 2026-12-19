@@ -1,0 +1,31 @@
+package com.hospital.service.impl;
+
+import java.time.LocalDate;
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import com.hospital.exception.InvalidDateException;
+import com.hospital.service.DoctorScheduleService;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Service
+@Slf4j
+public class DoctorScheduleServiceImpl implements DoctorScheduleService {
+
+	@Override
+	@Transactional
+	public void markDoctorUnavilable(String doctorId, List<LocalDate> dates) {
+		validateDates(dates);
+	}
+	private void validateDates(List<LocalDate> dates) {
+
+		LocalDate today = LocalDate.now();
+		if (dates.stream().anyMatch(match->match.isBefore(today))) {
+			throw new InvalidDateException("Dates must be today or later.");
+		}
+	}
+
+}

@@ -1,0 +1,9 @@
+package com.hospital.exception;
+
+public class PasswordDoesntExistException extends Exception {
+
+	public PasswordDoesntExistException(String msg) {
+
+		super(msg);
+	}
+}

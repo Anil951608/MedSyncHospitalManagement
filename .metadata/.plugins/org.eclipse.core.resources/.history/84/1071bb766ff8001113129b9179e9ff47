@@ -1,0 +1,47 @@
+package com.hospital.service.impl;
+
+import java.util.List;
+
+import com.hospital.dto.RegisterStaffDTO;
+import com.hospital.dto.StaffDetailsDTO;
+import com.hospital.service.StaffService;
+
+public class StaffServiceImpl implements StaffService {
+
+	@Override
+	public StaffDetailsDTO registerStaff(RegisterStaffDTO registerStaffDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public StaffDetailsDTO updateStaff(String staffId, RegisterStaffDTO registerStaffDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public StaffDetailsDTO getStaffDetails(String id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<StaffDetailsDTO> getAllStaffDetails() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<StaffDetailsDTO> getStaffByName(String name) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteStaff(String id) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

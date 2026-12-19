@@ -1,0 +1,10 @@
+package com.hospital.service;
+
+import com.hospital.dto.PatientDetailsDTO;
+import com.hospital.dto.RegistePatientDTO;
+
+public interface PatientService {
+
+	PatientDetailsDTO registerPatient(RegistePatientDTO patientDTO);
+
+}

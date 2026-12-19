@@ -1,0 +1,17 @@
+package com.hospital.model;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Id;
+
+public class Bed {
+
+	@Id
+	@Column(nullable = false)
+	private String bedNumber;
+
+	private Boolean isOccupied;
+
+	private Room room;
+
+	private Patient patient;
+}

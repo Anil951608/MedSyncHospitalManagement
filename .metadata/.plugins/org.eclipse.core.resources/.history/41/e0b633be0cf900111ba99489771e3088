@@ -1,0 +1,47 @@
+package com.hospital.service.impl;
+
+import java.util.List;
+
+import com.hospital.dto.DoctorDetailsDTO;
+import com.hospital.dto.RegisterDoctorDTO;
+import com.hospital.service.DoctorService;
+
+public class DoctorServiceImpl implements DoctorService {
+
+	@Override
+	public DoctorDetailsDTO registerDoctor(RegisterDoctorDTO doctorDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public DoctorDetailsDTO updateDoctorDetails(String doctorId, RegisterDoctorDTO doctorDTO) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public DoctorDetailsDTO getDoctorDetails(String doctorId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<DoctorDetailsDTO> getAllDoctors() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public List<DoctorDetailsDTO> getDoctorsByName(String name) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public void deleteDoctor(String doctorId) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

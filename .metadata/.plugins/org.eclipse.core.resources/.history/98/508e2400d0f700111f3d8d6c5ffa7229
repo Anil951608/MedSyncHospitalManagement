@@ -1,0 +1,17 @@
+package com.hospital.dto;
+
+public class AddressDTO {
+
+	private String street;
+
+	private String landMark;
+
+	private String city;
+
+	private String postalCode;
+
+	private String state;
+
+	private String country;
+
+}

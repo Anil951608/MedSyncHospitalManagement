@@ -1,0 +1,21 @@
+spring.application.name=MedSyncAIHosptialManagement
+
+
+logging.file.name=application.log
+
+spring.profiles.active=dev
+
+
+#http://localhost:8080/users --> default
+#http://localhost:8080/api/v1/users -->  use this instead
+#
+#server.servlet.context-path=/api/v1
+
+
+
+spring.datasource.url=jdbc:h2:mem:testdb
+spring.datasource.username=anilmortal123@gmail.com
+    password: snci tuas sjpg sibt
+spring.datasource.password=
+spring.h2.console.enabled=true
+

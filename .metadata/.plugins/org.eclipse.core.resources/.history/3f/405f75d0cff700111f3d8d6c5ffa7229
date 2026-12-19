@@ -1,0 +1,25 @@
+package com.hospital.dto;
+
+import java.time.LocalDate;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class RegistePatientDTO {
+
+	private String patientId;
+
+	private String firstName;
+
+	private String lastName;
+
+	private String email;
+
+	private String phoneNumber;
+
+	private String gender;
+
+	private LocalDate dateOfBirth; // Stored in 'YYYY-MM-DD' format.
+
+	private AddressDTO addressDTO;
+}

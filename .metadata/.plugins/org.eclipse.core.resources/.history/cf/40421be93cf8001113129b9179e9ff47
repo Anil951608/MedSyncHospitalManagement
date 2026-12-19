@@ -1,0 +1,22 @@
+package com.hospital.builder;
+
+import com.hospital.dto.RegistePatientDTO;
+import com.hospital.model.Address;
+import com.hospital.model.Patient;
+
+public class PatientBuilder {
+
+	public static Patient buildPatientFromDTO(RegistePatientDTO dto) {
+		if (dto == null) {
+			return null;
+		}
+		return Patient.builder().firstName(dto.getFirstName()).lastName(dto.getLastName()).email(dto.getEmail())
+				.phoneNumber(dto.getPhoneNumber()).gender(dto.getGender()).dateOfBirth(dto.getDateOfBirth())
+				.address(Address.builder().state(dto.getAddressDTO().getStreet())
+						.landMark(dto.getAddressDTO().getLandMark()).city(dto.getAddressDTO().getCity())
+						.state(dto.getAddressDTO().getState()).postalCode(dto.getAddressDTO().getPostalCode())
+						.country(dto.getAddressDTO().getCountry()).build())
+				.build();
+	}
+
+}

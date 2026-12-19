@@ -1,0 +1,49 @@
+package com.hospital.model;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
+import java.util.List;
+import java.util.Random;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.PrePersist;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import lombok.ToString;
+
+@Entity
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+@ToString
+public class Patient {
+
+	
+	private String patientId;
+	private String firstName;
+	private String lastName;
+	private String email;
+	private String phoneNumber;
+	private String gender;
+	private LocalDate dateOfBirth;
+	private Address address;
+	
+	@ToString.Exclude
+	private List<Appointment> appointments;
+
+	@PrePersist
+	private void generatePatientId() {
+		if (this.patientId == null) {
+			String yearMonth = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMM"));
+
+			String randomDigit = String.format("%06d", new Random().nextInt(1_000_000));
+
+			this.patientId = yearMonth + randomDigit;
+		}
+	}
+
+}

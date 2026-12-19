@@ -1,0 +1,18 @@
+package com.hospital.controller;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import com.hospital.dto.PatientDetailsDTO;
+import com.hospital.dto.RegistePatientDTO;
+
+@RestController
+@RequestMapping("/patient")
+public class PatientController {
+
+	public ResponseEntity<PatientDetailsDTO> registerPatient(@RequestBody RegistePatientDTO patientDTO){
+		
+	}
+}

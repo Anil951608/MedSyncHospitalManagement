@@ -1,0 +1,28 @@
+package com.hospital.security;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.web.SecurityFilterChain;
+
+@Configuration
+public class SecurityConfig {
+
+	@Bean
+	SecurityFilterChain securityFilterChain(HttpSecurity http) {
+		return http.csrf(csrf -> csrf.disable()).cors(cors -> cors.disable())
+				.authorizeHttpRequests(request -> request.requestMatchers("/auth/**").permitAll())
+				.authorizeHttpRequests(request -> request
+						.requestMatchers("/v3/api-docs/**", "/swagger-ui/**", "/swagger-ui.html").permitAll())
+				.authorizeHttpRequests(request -> request.requestMatchers("/h2-console/**").permitAll())
+				.authorizeHttpRequests(
+						request -> request.requestMatchers("/rooms/**").hasAnyRole("SUPERADMIN", "ADMIN"))
+				.authorizeHttpRequests(
+						request -> request.requestMatchers("/staff/**").hasAnyRole("SUPERADMIN", "ADMIN"))
+				.authorizeHttpRequests(request -> request.requestMatchers("/doctor-schedule/**")
+						.hasAnyRole("SUPERADMIN", "ADMIN", "DOCTOR"))
+
+				.build();
+
+	}
+}
