@@ -1,7 +1,0 @@
-package com.hospital.service.impl;
-
-import com.hospital.service.RoomService;
-
-public class RoomServiceImpl implements RoomService {
-
-}

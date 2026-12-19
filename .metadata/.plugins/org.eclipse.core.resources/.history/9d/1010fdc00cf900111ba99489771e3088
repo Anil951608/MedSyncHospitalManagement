@@ -1,5 +1,0 @@
-package com.hospital.service.exception;
-
-public class DoctorServiceException extends Exception {
-
-}

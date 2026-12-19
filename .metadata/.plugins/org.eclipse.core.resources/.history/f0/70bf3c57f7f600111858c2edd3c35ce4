@@ -1,8 +1,0 @@
-package com.hospital.model;
-
-public class Doctor extends Staff {
-
-	private String specialization;
-
-	// Additional doctor-specific fields can be added here
-}

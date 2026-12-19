@@ -1,7 +1,0 @@
-package com.hospital.service.impl;
-
-import com.hospital.service.PatientService;
-
-public class PatientServiceImpl implements PatientService {
-
-}

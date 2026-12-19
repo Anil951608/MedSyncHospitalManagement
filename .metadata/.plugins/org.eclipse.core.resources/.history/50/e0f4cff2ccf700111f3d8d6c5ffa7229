@@ -1,7 +1,0 @@
-package com.hospital.service.impl;
-
-import com.hospital.service.UserService;
-
-public class UserServiceImpl implements UserService {
-
-}
